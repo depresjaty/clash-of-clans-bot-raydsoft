@@ -1,14 +1,14 @@
-# RaydSync: Clash of Clans bot for Windows and MuMu Player
+# RaydSoft: Clash of Clans bot for Windows and MuMu Player
 
-RaydSync is a Clash of Clans bot (macro) for Windows. It runs the game inside MuMu Player and farms on its own, on several accounts at once, from one dashboard.
+RaydSoft is a Clash of Clans bot (macro) for Windows. It runs the game inside MuMu Player and farms on its own, on several accounts at once, from one dashboard.
 
 **Website, plans and download: [raydsoft.com](https://raydsoft.com)**
 
-![RaydSync dashboard with two MuMu instances farming](assets/raydsync-dashboard-preview.png)
+![RaydSoft dashboard with two MuMu instances farming](assets/raydsoft-dashboard-preview.png)
 
 *The interactive preview from raydsoft.com, running on sample data.*
 
-> This repository is an information page. RaydSync is closed-source and there is no source code or download here.
+> This repository is an information page. RaydSoft is closed-source and there is no source code or download here.
 
 ## Requirements
 
@@ -25,7 +25,7 @@ One edition with every feature. You only choose how long: 1 week, 1 month or 3 m
 
 ## Links
 
-- [What RaydSync does](https://raydsoft.com/clash-of-clans-bot)
+- [What RaydSoft does](https://raydsoft.com/clash-of-clans-bot)
 - [Setup on MuMu Player, step by step](https://raydsoft.com/clash-of-clans-macro-mumu)
 - [Clash of Clans bots and macros compared](https://raydsoft.com/clash-of-clans-bot-comparison)
 - [Farming guides](https://raydsoft.com/guides)
