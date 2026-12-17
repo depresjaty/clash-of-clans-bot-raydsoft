@@ -1,6 +1,6 @@
-# RaydSoft: Clash of Clans bot for Windows and MuMu Player
+# RaydSoft: AI farming bot for Windows and MuMu Player
 
-RaydSoft is a Clash of Clans bot (macro) for Windows. It runs the game inside MuMu Player and farms on its own, on several accounts at once, from one dashboard.
+RaydSoft is an AI farming bot (macro) for Windows. It runs the game inside MuMu Player and farms on its own, on several accounts at once, from one dashboard.
 
 **Website, plans and download: [raydsoft.com](https://raydsoft.com)**
 
@@ -16,7 +16,7 @@ RaydSoft is a Clash of Clans bot (macro) for Windows. It runs the game inside Mu
 | --- | --- |
 | PC | Windows 10 or 11 |
 | Emulator | MuMu Player 12, one instance per account |
-| Game | Clash of Clans set to English |
+| Game | Set to English |
 | License | One PC per account |
 
 ## Plans
@@ -25,9 +25,9 @@ One edition with every feature. You only choose how long: 1 week, 1 month or 3 m
 
 ## Links
 
-- [What RaydSoft does](https://raydsoft.com/clash-of-clans-bot)
-- [Setup on MuMu Player, step by step](https://raydsoft.com/clash-of-clans-macro-mumu)
-- [Clash of Clans bots and macros compared](https://raydsoft.com/clash-of-clans-bot-comparison)
+- [What RaydSoft does](https://raydsoft.com/farming-bot)
+- [Setup on MuMu Player, step by step](https://raydsoft.com/mumu-setup)
+- [Farming bots and macros compared](https://raydsoft.com/bot-comparison)
 - [Farming guides](https://raydsoft.com/guides)
 
 ## Need help?
@@ -36,4 +36,4 @@ Join the [RaydSoft Discord](https://discord.gg/cd7xy7GmaD) and open a ticket.
 
 ---
 
-Automating Clash of Clans is against Supercell's Terms of Service and can get an account banned. RaydSoft is not affiliated with, endorsed or sponsored by Supercell. Clash of Clans is a trademark of Supercell.
+Automating the game is against Supercell's Terms of Service and can get an account banned. RaydSoft is not affiliated with, endorsed or sponsored by Supercell.
